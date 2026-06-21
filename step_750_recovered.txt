@@ -1,0 +1,73 @@
+Created At: 2026-06-11T10:36:19Z
+Completed At: 2026-06-11T10:36:20Z
+File Path: `file:///e:/Galib%20Bhai/src/app/page.tsx`
+Total Lines: 2064
+Total Bytes: 104686
+Showing lines 400 to 760
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+400:         </section>
+401:         <section className="portfolio">
+402:           <div className="w-layout-blockcontainer container w-container">
+403:             <div className="portfolio-row">
+404:               <div className="portfolio-title">
+405:                 <div className="portfolio-title-top">
+406:                   <h3
+407:                     data-w-id="279e2c1b-2eaf-ff18-f0cd-ee559f36c077"
+408:                     className="portfolio-section-title"
+409:                   >
+410:                     {settings.portfolioTitle1 || "Explore"}
+411:                   </h3>
+412:                 </div>
+413:                 <div
+414:                   data-w-id="e7fb195d-5395-b3ce-12ff-0292c176c5a6"
+415:                   className="portfolio-title-box"
+416:                 >
+417:                   <div className="section-title-wrap">
+418:                     <div className="section-title-cirle" />
+419:                     <div className="section-title">Portfolio</div>
+420:                   </div>
+421:                   <h3 className="portfolio-section-title">{settings.portfolioTitle2 || "Our newest"} </h3>
+422:                 </div>
+423:                 <div className="portfolio-title-box _02">
+424:                   <h3
+425:                     data-w-id="9ecaf25c-45f0-184d-e346-9f4f97458658"
+426:                     className="portfolio-section-title _02"
+427:                   >
+428:                     {settings.portfolioTitle3 || "Projects Gallery"}
+429:                   </h3>
+430:                 </div>
+431:               </div>
+432:               <div className="portfolio-item
+<truncated 17345 bytes>
+e-nav-2 w-slider-nav w-round w-num" />
+731:               </div>
+732:               <div style={{ display: 'flex', justifyContent: 'center', marginTop: '60px' }}>
+733:                 <div className="theme-button-wrap">
+734:                   <a href="/portfolio" className="btn-link-wrap color w-inline-block">
+735:                     <div className="btn-text-wrap-02">
+736:                       <div className="btn-text-box">
+737:                         <div className="button-text">View All Projects</div>
+738:                         <div className="button-text">View All Projects</div>
+739:                       </div>
+740:                       <div className="btn-text-box _02">
+741:                         <img loading="lazy" src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg" alt="arrow" className="arrow" />
+742:                         <img loading="lazy" src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg" alt="arrow" className="arrow" />
+743:                       </div>
+744:                     </div>
+745:                   </a>
+746:                 </div>
+747:               </div>
+748:             </div>
+749:           </div>
+750:         </section>
+751:         <section className="service">
+752:           <div className="w-layout-blockcontainer container w-container">
+753:             <div className="service-row">
+754:               <div className="service-top">
+755:                 <div className="service-top-left">
+756:                   <div
+757:                     data-w-id="f92041ed-40a2-c4b5-1fe2-13a4666afeb0"
+758:                     className="section-title-wrap"
+759:                   >
+760:                     <div className="section-title-cirle" />
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

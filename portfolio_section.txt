@@ -1,0 +1,69 @@
+Created At: 2026-06-11T09:10:53Z
+Completed At: 2026-06-11T09:10:53Z
+File Path: `file:///e:/Galib%20Bhai/src/app/page.tsx`
+Total Lines: 2172
+Total Bytes: 109510
+Showing lines 340 to 400
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+340:                   className="counter-wrap"
+341:                 >
+342:                   <div className="counter-item">
+343:                     <div className="counter-item-text">17</div>
+344:                     <p className="counter-text">Years of experience</p>
+345:                   </div>
+346:                   <div className="counter-item">
+347:                     <div className="counter-item-text">67+</div>
+348:                     <p className="counter-text">Expert members</p>
+349:                   </div>
+350:                   <div className="counter-item">
+351:                     <div className="counter-item-text">1M+</div>
+352:                     <p className="counter-text _02">Fully satisfied clients</p>
+353:                   </div>
+354:                 </div>
+355:                 <img
+356:                   src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/69953651ddb97bfe1f42f0f4_about-c.svg"
+357:                   loading="lazy"
+358:                   data-w-id="12174b4c-5c1d-c071-7135-9d01f95007d1"
+359:                   alt="about-c"
+360:                   className="about-c"
+361:                 />
+362:               </div>
+363:             </div>
+364:           </div>
+365:         </section>
+366:         <section className="portfolio">
+367:           <div className="w-layout-blockcontainer container w-container">
+368:             <div className="portfolio-row">
+369:               <div className="portfolio-title">
+370:                 <div className="portfolio-title-top">
+371:                   <h3
+372:                     data-w-id="279e2c1b-2eaf-ff18-f0cd-ee559f36c077"
+373:                     className="portfolio-section-title"
+374:                   >
+375:                     Explore
+376:                   </h3>
+377:                 </div>
+378:                 <div
+379:                   data-w-id="e7fb195d-5395-b3ce-12ff-0292c176c5a6"
+380:                   className="portfolio-title-box"
+381:                 >
+382:                   <div className="section-title-wrap">
+383:                     <div className="section-title-cirle" />
+384:                     <div className="section-title">Portfolio</div>
+385:                   </div>
+386:                   <h3 className="portfolio-section-title">Our newest </h3>
+387:                 </div>
+388:                 <div className="portfolio-title-box _02">
+389:                   <h3
+390:                     data-w-id="9ecaf25c-45f0-184d-e346-9f4f97458658"
+391:                     className="portfolio-section-title _02"
+392:                   >
+393:                     Projects Gallery
+394:                   </h3>
+395:                 </div>
+396:               </div>
+397:               <div className="portfolio-item-wrap">
+398:                 <div className="portfolio-collection-list-wrapper max-weight-01 w-dyn-list">
+399:                   <div
+400:                     role="list"
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

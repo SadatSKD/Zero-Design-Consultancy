@@ -1,0 +1,318 @@
+[
+  {
+    "step_index": 102,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Updated the home page to fetch SiteSettings from MongoDB and display dynamic content instead of hardcoded HTML.\"",
+      "Instruction": "\"Inject dynamic data from the database into the homepage.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":4,\"ReplacementContent\":\"import WebflowInitializer from \\\"@/components/WebflowInitializer\\\";\\nimport dbConnect from \\\"@/lib/mongodb\\\";\\nimport { SiteSettings } from \\\"@/models/SiteSettings\\\";\\n\\nexport default async function Page() {\\n  await dbConnect();\\n  let settings = await SiteSettings.findOne();\\n  if (!settings) {\\n    settings = {\\n      phoneNumber: \\\"++87(123)09876\\\",\\n      heroTitle: \\\"Dreem Studio\\\",\\n      heroSubtitle: \\\"From concept to completion, we specialize in blending creativity with functionality.\\\",\\n      aboutText: \\\"We’re a forward-thinking architecture firm committed to creating designs that are not only visually stunning but also environmentally responsible and functional\\\",\\n      heroImageUrl: \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69941ffee1bc23a8fe3ee04e_modern-residential-district-with-green-roof-balcony-generated-by-ai%201.avif\\\",\\n    };\\n  }\\n\\n  return (\",\"StartLine\":1,\"TargetContent\":\"import WebflowInitializer from \\\"@/components/WebflowInitializer\\\";\\n\\nexport default function Page() {\\n  return (\"},{\"AllowMultiple\":false,\"EndLine\":77,\"ReplacementContent\":\"                        <div className=\\\"call-link\\\">{settings.phoneNumber}</div>\",\"StartLine\":77,\"TargetContent\":\"                        <div className=\\\"call-link\\\">++87(123)09876</div>\"},{\"AllowMultiple\":false,\"EndLine\":95,\"ReplacementContent\":\"              <p\\n                data-w-id=\\\"5e2a3cf8-1193-eeff-ccef-5ecf698977f4\\\"\\n                className=\\\"hero-text\\\"\\n              >\\n                {settings.heroSubtitle}\\n              </p>\",\"StartLine\":89,\"TargetContent\":\"              <p\\n                data-w-id=\\\"5e2a3cf8-1193-eeff-ccef-5ecf698977f4\\\"\\n                className=\\\"hero-text\\\"\\n              >\\n                From concept to completion, we specialize in blending creativity\\n                with functionality.\\n              </p>\"},{\"AllowMultiple\":false,\"EndLine\":137,\"ReplacementContent\":\"                <h1\\n                  data-w-id\n<truncated 1472 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Updating page.tsx with dynamic fields\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 112,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Fixed Mongoose serialization error by adding .lean() to the query.\"",
+      "EndLine": "6",
+      "Instruction": "\"Add .lean() to the SiteSettings.findOne() query.\"",
+      "ReplacementContent": "\"  let settings = await SiteSettings.findOne().lean();\"",
+      "StartLine": "6",
+      "TargetContent": "\"  let settings = await SiteSettings.findOne();\"",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Fixing Mongoose serialization\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 394,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Update Home Page to use dynamic homeImages\"",
+      "Instruction": "\"Extract `homeImages` from settings and replace hardcoded img srcs.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":14,\"ReplacementContent\":\"  const settings = (await SiteSettings.findOne().lean() as any) || {};\\n  const homeImages = settings.homeImages || {};\",\"StartLine\":14,\"TargetContent\":\"  const settings = (await SiteSettings.findOne().lean() as any) || {};\"},{\"AllowMultiple\":false,\"EndLine\":329,\"ReplacementContent\":\"                  <img\\n                    src={homeImages.about1 || \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/699455725d72d57dfa658881_about-1.avif\\\"}\\n                    loading=\\\"lazy\\\"\\n                    data-w-id=\\\"9dd7e497-48ef-0438-3547-97076a303ed9\\\"\\n                    alt=\\\"Smiling woman with short dark hair wearing wireless earbuds and a dark oversized sweatshirt, looking at her phone with her shadow cast on a gray wall behind her.\\\"\\n                    className=\\\"image\\\"\\n                  />\",\"StartLine\":323,\"TargetContent\":\"                  <img\\n                    src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/699455725d72d57dfa658881_about-1.avif\\\"\\n                    loading=\\\"lazy\\\"\\n                    data-w-id=\\\"9dd7e497-48ef-0438-3547-97076a303ed9\\\"\\n                    alt=\\\"Smiling woman with short dark hair wearing wireless earbuds and a dark oversized sweatshirt, looking at her phone with her shadow cast on a gray wall behind her.\\\"\\n                    className=\\\"image\\\"\\n                  />\"},{\"AllowMultiple\":false,\"EndLine\":336,\"ReplacementContent\":\"                  <img\\n                    src={homeImages.about2 || \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/699455a81a33870b9d4fceb7_about-2.avif\\\"}\\n                    loading=\\\"lazy\\\"\\n                    data-w-id=\\\"5154fd43-84be-82e7-5370-10c499ed5a75\\\"\\n                    alt=\\\"Modern two-story house with an illuminated balcony, outdoor seating area, fireplace, and palm trees at dusk.\\\"\\n                    className=\\\"about-img-two\\\"\\n                  />\",\"StartLine\":330,\"TargetContent\":\"                  <img\\n        \n<truncated 2329 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Updating Home page images\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 400,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Fixing top of Home Page\"",
+      "EndLine": "9",
+      "Instruction": "\"Fix the broken code block.\"",
+      "ReplacementContent": "\"  let settings = (await SiteSettings.findOne().lean() as any);\\n  if (!settings) {\\n    settings = {\\n      phoneNumber: \\\"++87(123)09876\\\",\\n      heroTitle: \\\"Dreem Studio\\\",\\n      heroSubtitle: \\\"From concept to completion, we specialize in blending creativity with functionality.\\\",\\n      aboutText: \\\"We’re a forward-thinking architecture firm committed to creating designs that are not only visually stunning but also environmentally responsible and functional\\\",\\n      heroImageUrl: \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69941ffee1bc23a8fe3ee04e_modern-residential-district-with-green-roof-balcony-generated-by-ai%201.avif\\\",\\n    };\\n  }\\n  const homeImages = settings.homeImages || {};\"",
+      "StartLine": "7",
+      "TargetContent": "\"      heroImageUrl: \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69941ffee1bc23a8fe3ee04e_modern-residential-district-with-green-roof-balcony-generated-by-ai%201.avif\\\",\\n    };\\n  }\"",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Fixing broken page code\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 456,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Update Home Page Portfolio section\"",
+      "Instruction": "\"Render portfolio items dynamically from MongoDB\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":4,\"ReplacementContent\":\"import { SiteSettings } from \\\"@/models/SiteSettings\\\";\\nimport { Portfolio } from \\\"@/models/Portfolio\\\";\",\"StartLine\":3,\"TargetContent\":\"import { SiteSettings } from \\\"@/models/SiteSettings\\\";\"},{\"AllowMultiple\":false,\"EndLine\":16,\"ReplacementContent\":\"      heroImageUrl: \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69941ffee1bc23a8fe3ee04e_modern-residential-district-with-green-roof-balcony-generated-by-ai%201.avif\\\",\\n    };\\n  }\\n  const homeImages = settings.homeImages || {};\\n\\n  const portfolios = await Portfolio.find().sort({ createdAt: -1 }).lean() as any[];\",\"StartLine\":12,\"TargetContent\":\"      heroImageUrl: \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69941ffee1bc23a8fe3ee04e_modern-residential-district-with-green-roof-balcony-generated-by-ai%201.avif\\\",\\n    };\\n  }\\n  const homeImages = settings.homeImages || {};\"},{\"AllowMultiple\":false,\"EndLine\":396,\"ReplacementContent\":\"              <div className=\\\"portfolio-title\\\">\\n                <div className=\\\"portfolio-title-top\\\">\\n                  <h3\\n                    data-w-id=\\\"279e2c1b-2eaf-ff18-f0cd-ee559f36c077\\\"\\n                    className=\\\"portfolio-section-title\\\"\\n                  >\\n                    {settings.portfolioTitle1 || \\\"Explore\\\"}\\n                  </h3>\\n                </div>\\n                <div\\n                  data-w-id=\\\"e7fb195d-5395-b3ce-12ff-0292c176c5a6\\\"\\n                  className=\\\"portfolio-title-box\\\"\\n                >\\n                  <div className=\\\"section-title-wrap\\\">\\n                    <div className=\\\"section-title-cirle\\\" />\\n                    <div className=\\\"section-title\\\">Portfolio</div>\\n                  </div>\\n                  <h3 className=\\\"portfolio-section-title\\\">{settings.portfolioTitle2 || \\\"Our newest\\\"} </h3>\\n                </div>\\n                <div className=\\\"portfolio-title-box _02\\\">\\n                  <h3\\n                    data-w-id=\\\"9ecaf25c-45f0-184d-e346-9f4\n<truncated 15395 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Update page.tsx portfolio\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 462,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Add fallback portfolios\"",
+      "Instruction": "\"Add fallback portfolios if the database returns an empty array.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":17,\"ReplacementContent\":\"  let portfolios = await Portfolio.find().sort({ createdAt: -1 }).lean() as any[];\\n  \\n  if (!portfolios || portfolios.length === 0) {\\n    portfolios = [\\n      {\\n        _id: \\\"default-1\\\",\\n        title: \\\"Modern Urban Home\\\",\\n        location: \\\"San Francisco, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699541cd48f5d78716f9e667_Modern%20Urban%20Home.avif\\\",\\n        slug: \\\"modern-urban-home\\\"\\n      },\\n      {\\n        _id: \\\"default-2\\\",\\n        title: \\\"Corporate Office Tower\\\",\\n        location: \\\"New York City, NY\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954217048443520bd0e1f8_Corporate%20Office%20Tower.avif\\\",\\n        slug: \\\"corporate-office-tower\\\"\\n      },\\n      {\\n        _id: \\\"default-3\\\",\\n        title: \\\"Sustainable Urban Park\\\",\\n        location: \\\"Downtown Chicago, IL\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954292bcd8700b1be9f572_Sustainable%20Urban%20Park.avif\\\",\\n        slug: \\\"sustainable-urban-park\\\"\\n      },\\n      {\\n        _id: \\\"default-4\\\",\\n        title: \\\"Luxury Beachfront Resort\\\",\\n        location: \\\"Malibu, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699543c6728987997b662853_Luxury%20Beachfront%20Resort.avif\\\",\\n        slug: \\\"luxury-beachfront-resort\\\"\\n      }\\n    ];\\n  }\",\"StartLine\":15,\"TargetContent\":\"  const portfolios = await Portfolio.find().sort({ createdAt: -1 }).lean() as any[];\"}]",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Add fallback portfolios\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 481,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Force dynamic rendering to prevent caching\"",
+      "Instruction": "\"Add `export const dynamic = \\\"force-dynamic\\\";` to the top of the file to fix caching.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":6,\"ReplacementContent\":\"import { Portfolio } from \\\"@/models/Portfolio\\\";\\n\\nexport const dynamic = \\\"force-dynamic\\\";\\n\\nexport default async function Page() {\",\"StartLine\":4,\"TargetContent\":\"import { Portfolio } from \\\"@/models/Portfolio\\\";\\n\\nexport default async function Page() {\"}]",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Fix caching on home page\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 501,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Use settings.homeProjects instead of Portfolio\"",
+      "Instruction": "\"Use `settings.homeProjects` to render the 4 featured projects exactly as the user requested.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":48,\"ReplacementContent\":\"  let portfolios = settings.homeProjects || [];\\n  if (!portfolios || portfolios.length === 0) {\\n    portfolios = [\\n      {\\n        title: \\\"Modern Urban Home\\\",\\n        location: \\\"San Francisco, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699541cd48f5d78716f9e667_Modern%20Urban%20Home.avif\\\",\\n        buttonText: \\\"See Full Project\\\",\\n        link: \\\"/portfolio/modern-urban-home\\\",\\n      },\\n      {\\n        title: \\\"Corporate Office Tower\\\",\\n        location: \\\"New York City, NY\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954217048443520bd0e1f8_Corporate%20Office%20Tower.avif\\\",\\n        buttonText: \\\"See Full Project\\\",\\n        link: \\\"/portfolio/corporate-office-tower\\\",\\n      },\\n      {\\n        title: \\\"Sustainable Urban Park\\\",\\n        location: \\\"Downtown Chicago, IL\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954292bcd8700b1be9f572_Sustainable%20Urban%20Park.avif\\\",\\n        buttonText: \\\"More about us\\\",\\n        link: \\\"/portfolio/sustainable-urban-park\\\",\\n      },\\n      {\\n        title: \\\"Luxury Beachfront Resort\\\",\\n        location: \\\"Malibu, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699543c6728987997b662853_Luxury%20Beachfront%20Resort.avif\\\",\\n        buttonText: \\\"More about us\\\",\\n        link: \\\"/portfolio/luxury-beachfront-resort\\\",\\n      }\\n    ];\\n  }\",\"StartLine\":17,\"TargetContent\":\"  let portfolios = await Portfolio.find().sort({ createdAt: -1 }).lean() as any[];\\n  \\n  if (!portfolios || portfolios.length === 0) {\\n    portfolios = [\\n      {\\n        _id: \\\"default-1\\\",\\n        title: \\\"Modern Urban Home\\\",\\n        location: \\\"San Francisco, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699541cd48f5d78716f9e667_Modern%20Urban%20Home.avif\\\",\\n        slug: \\\"modern-urban-home\\\"\\n      },\\n      {\\n      \n<truncated 5669 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Use homeProjects from settings\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 542,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Sync phone number in header\"",
+      "Instruction": "\"Replace hardcoded phone number in the header with the dynamic one from settings.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":true,\"EndLine\":131,\"ReplacementContent\":\"                      <div className=\\\"call-text\\\">Phone Us</div>\\n                      <div className=\\\"call-link\\\">{settings?.phoneNumber || \\\"++87(123)09876\\\"}</div>\\n                    </div>\\n                  </div>\\n                </a>\",\"StartLine\":127,\"TargetContent\":\"                      <div className=\\\"call-text\\\">Phone Us</div>\\n                      <div className=\\\"call-link\\\">++87(123)09876</div>\\n                    </div>\\n                  </div>\\n                </a>\"},{\"AllowMultiple\":true,\"EndLine\":119,\"ReplacementContent\":\"              <div className=\\\"header-item-right\\\">\\n                <a href={`tel:${settings?.phoneNumber || \\\"++87(123)09876\\\"}`} className=\\\"call-link w-inline-block\\\">\\n                  <div className=\\\"header-item-right-wrap\\\">\",\"StartLine\":117,\"TargetContent\":\"              <div className=\\\"header-item-right\\\">\\n                <a href=\\\"tel:(270)234-567876\\\" className=\\\"call-link w-inline-block\\\">\\n                  <div className=\\\"header-item-right-wrap\\\">\"}]",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Sync phone in page.tsx\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 587,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Redesign hero section\"",
+      "Instruction": "\"Replace the webflow hero section with a clean, modern split-screen layout\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":197,\"ReplacementContent\":\"        <section className=\\\"custom-hero\\\">\\n          <div className=\\\"custom-hero-content\\\">\\n            <h1\\n              data-w-id=\\\"eeb3abab-ac3c-a643-620d-259d35591f23\\\"\\n              className=\\\"custom-hero-title\\\"\\n            >\\n              {settings.heroTitle}\\n            </h1>\\n            <p\\n              data-w-id=\\\"5e2a3cf8-1193-eeff-ccef-5ecf698977f4\\\"\\n              className=\\\"custom-hero-subtitle\\\"\\n            >\\n              {settings.heroSubtitle}\\n            </p>\\n            <div\\n              data-w-id=\\\"ca70bdd8-97d2-49f2-9048-11cc682e13a8\\\"\\n              className=\\\"hero-btn-wrap\\\"\\n            >\\n              <div\\n                data-w-id=\\\"f14c5ce3-9136-863a-1f60-57b0c48f31c7\\\"\\n                className=\\\"theme-button-wrap\\\"\\n              >\\n                <a\\n                  href=\\\"/service\\\"\\n                  className=\\\"btn-link-wrap color w-inline-block\\\"\\n                >\\n                  <div className=\\\"btn-text-wrap-02\\\">\\n                    <div className=\\\"btn-text-box\\\">\\n                      <div className=\\\"button-text\\\">Explore Our Work</div>\\n                      <div className=\\\"button-text\\\">Explore Our Work</div>\\n                    </div>\\n                    <div className=\\\"btn-text-box _02\\\">\\n                      <img\\n                        loading=\\\"lazy\\\"\\n                        src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg\\\"\\n                        alt=\\\"arrow\\\"\\n                        className=\\\"arrow\\\"\\n                      />\\n                      <img\\n                        loading=\\\"lazy\\\"\\n                        src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg\\\"\\n                        alt=\\\"arrow\\\"\\n                        className=\\\"arrow\\\"\\n                      />\\n                \n<truncated 3217 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Redesign hero section\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 655,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Add View All Projects button to homepage\"",
+      "Instruction": "\"Add the 'View All Projects' button below the portfolio grid in the portfolio section.\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":734,\"ReplacementContent\":\"                <div className=\\\"slide-nav-2 w-slider-nav w-round w-num\\\" />\\n              </div>\\n              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '60px' }}>\\n                <div className=\\\"theme-button-wrap\\\">\\n                  <a href=\\\"/portfolio\\\" className=\\\"btn-link-wrap color w-inline-block\\\">\\n                    <div className=\\\"btn-text-wrap-02\\\">\\n                      <div className=\\\"btn-text-box\\\">\\n                        <div className=\\\"button-text\\\">View All Projects</div>\\n                        <div className=\\\"button-text\\\">View All Projects</div>\\n                      </div>\\n                      <div className=\\\"btn-text-box _02\\\">\\n                        <img loading=\\\"lazy\\\" src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg\\\" alt=\\\"arrow\\\" className=\\\"arrow\\\" />\\n                        <img loading=\\\"lazy\\\" src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg\\\" alt=\\\"arrow\\\" className=\\\"arrow\\\" />\\n                      </div>\\n                    </div>\\n                  </a>\\n                </div>\\n              </div>\\n            </div>\\n          </div>\\n        </section>\",\"StartLine\":730,\"TargetContent\":\"                <div className=\\\"slide-nav-2 w-slider-nav w-round w-num\\\" />\\n              </div>\\n            </div>\\n          </div>\\n        </section>\"}]",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Add view all button\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 755,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Update app/page.tsx to use dynamic featured portfolios\"",
+      "Instruction": "\"Fetch `isFeatured` portfolios and map them dynamically in the slider as well\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":55,\"ReplacementContent\":\"  let portfoliosRaw = await Portfolio.find({ isFeatured: true }).lean();\\n  let portfolios = portfoliosRaw.map((p: any) => ({\\n    title: p.title,\\n    location: p.location,\\n    imageUrl: p.imageUrl,\\n    link: `/portfolio/${p.slug}`,\\n    buttonText: \\\"See Full Project\\\"\\n  }));\\n\\n  if (portfolios.length === 0) {\\n    portfolios = [\\n      {\\n        title: \\\"No Featured Projects\\\",\\n        location: \\\"Check CMS\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699541cd48f5d78716f9e667_Modern%20Urban%20Home.avif\\\",\\n        buttonText: \\\"See Full Project\\\",\\n        link: \\\"/portfolio\\\",\\n      }\\n    ];\\n  }\",\"StartLine\":22,\"TargetContent\":\"  let portfolios = settings.homeProjects || [];\\n  if (!portfolios || portfolios.length === 0) {\\n    portfolios = [\\n      {\\n        title: \\\"Modern Urban Home\\\",\\n        location: \\\"San Francisco, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699541cd48f5d78716f9e667_Modern%20Urban%20Home.avif\\\",\\n        buttonText: \\\"See Full Project\\\",\\n        link: \\\"/portfolio/modern-urban-home\\\",\\n      },\\n      {\\n        title: \\\"Corporate Office Tower\\\",\\n        location: \\\"New York City, NY\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954217048443520bd0e1f8_Corporate%20Office%20Tower.avif\\\",\\n        buttonText: \\\"See Full Project\\\",\\n        link: \\\"/portfolio/corporate-office-tower\\\",\\n      },\\n      {\\n        title: \\\"Sustainable Urban Park\\\",\\n        location: \\\"Downtown Chicago, IL\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954292bcd8700b1be9f572_Sustainable%20Urban%20Park.avif\\\",\\n        buttonText: \\\"More about us\\\",\\n        link: \\\"/portfolio/sustainable-urban-park\\\",\\n      },\\n      {\\n        title: \\\"Luxury Beachfront Resort\\\",\\n        location: \\\"Malibu, CA\\\",\\n        imageUrl: \\\"https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18\n<truncated 15792 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Dynamic mapping of featured projects\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 875,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Update homepage dynamic link usage\"",
+      "Instruction": "\"Use item.buttonText and item.buttonLink from DB if they exist\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":28,\"ReplacementContent\":\"    imageUrl: p.imageUrl,\\n    link: p.buttonLink || `/portfolio/${p.slug}`,\\n    buttonText: p.buttonText || \\\"See Full Project\\\"\\n  }));\",\"StartLine\":26,\"TargetContent\":\"    imageUrl: p.imageUrl,\\n    link: `/portfolio/${p.slug}`,\\n    buttonText: \\\"See Full Project\\\"\\n  }));\"}]",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Update homepage mapping for custom links\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 953,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Update homepage to use dynamic partner text and logos\"",
+      "Instruction": "\"Map over settings.partnerLogos for the 3 ticker wraps and use settings.partnerText\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":20,\"ReplacementContent\":\"  const partnerText = settings.partnerText || \\\"Where architecture meets innovation and craftsmanship\\\";\\n  const partnerLogos = settings.partnerLogos && settings.partnerLogos.length > 0 ? settings.partnerLogos : [\\n    \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69943e488ae6f351bcc7fe83_53b94486f4808bb9b484e0b25de1e292_patner-1.svg\\\",\\n    \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69943e488ae6f351bcc7fe82_3d87d137dc70438002daaf012ef1be17_patner-2.svg\\\",\\n    \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69943e488ae6f351bcc7fe81_507850aaae064eb03cb3d77f53daa79e_patner-3.svg\\\",\\n    \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69943e488ae6f351bcc7fe80_8299b88e099b6ba01d8abd0fd65967d8_patner-4.svg\\\",\\n    \\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69943e488ae6f351bcc7fe8a_aba6800ed92084740add3665d0df9059_pat-5.svg\\\"\\n  ];\\n\\n  let portfoliosRaw = await Portfolio.find({ isFeatured: true }).lean();\",\"StartLine\":19,\"TargetContent\":\"  let portfoliosRaw = await Portfolio.find({ isFeatured: true }).lean();\"},{\"AllowMultiple\":false,\"EndLine\":198,\"ReplacementContent\":\"                      {partnerText}\",\"StartLine\":198,\"TargetContent\":\"                      Where architecture meets innovation and craftsmanship\"},{\"AllowMultiple\":false,\"EndLine\":237,\"ReplacementContent\":\"                  {partnerLogos.map((logo: string, idx: number) => (\\n                    <img key={`logo-1-${idx}`} loading=\\\"lazy\\\" src={logo} alt={`partner-${idx}`} className=\\\"client-img\\\" />\\n                  ))}\",\"StartLine\":208,\"TargetContent\":\"                  <img\\n                    loading=\\\"lazy\\\"\\n                    src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69943e488ae6f351bcc7fe83_53b94486f4808bb9b484e0b25de1e292_patner-1.svg\\\"\\n                    alt=\\\"patner-1\\\"\\n                    className=\\\"client-img\\\"\\n                  />\\n                  <img\\n            \n<truncated 5165 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Update homepage partner maps\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 1111,
+    "name": "multi_replace_file_content",
+    "args": {
+      "Description": "\"Replace hardcoded header and footer with components in app/page.tsx\"",
+      "Instruction": "\"Import Header and Footer, and replace the hardcoded HTML sections\"",
+      "ReplacementChunks": "[{\"AllowMultiple\":false,\"EndLine\":4,\"ReplacementContent\":\"import WebflowInitializer from \\\"@/components/WebflowInitializer\\\";\\nimport dbConnect from \\\"@/lib/mongodb\\\";\\nimport { SiteSettings } from \\\"@/models/SiteSettings\\\";\\nimport { Portfolio } from \\\"@/models/Portfolio\\\";\\nimport Header from \\\"@/components/Header\\\";\\nimport Footer from \\\"@/components/Footer\\\";\",\"StartLine\":1,\"TargetContent\":\"import WebflowInitializer from \\\"@/components/WebflowInitializer\\\";\\nimport dbConnect from \\\"@/lib/mongodb\\\";\\nimport { SiteSettings } from \\\"@/models/SiteSettings\\\";\\nimport { Portfolio } from \\\"@/models/Portfolio\\\";\"},{\"AllowMultiple\":false,\"EndLine\":130,\"ReplacementContent\":\"      <div className=\\\"page-wrapper\\\">\\n        <Header activePath=\\\"/\\\" />\",\"StartLine\":55,\"TargetContent\":\"      <div className=\\\"page-wrapper\\\">\\n        <section className=\\\"header-section\\\">\\n          <div className=\\\"w-layout-blockcontainer header-container w-container\\\">\\n            <div className=\\\"header-wrap\\\">\\n              <div\\n                data-animation=\\\"default\\\"\\n                data-collapse=\\\"medium\\\"\\n                data-duration={400}\\n                data-easing=\\\"ease\\\"\\n                data-easing2=\\\"ease\\\"\\n                role=\\\"banner\\\"\\n                className=\\\"navbar w-nav\\\"\\n              >\\n                <div className=\\\"header-item-left\\\">\\n                  <a\\n                    href=\\\"/\\\"\\n                    aria-current=\\\"page\\\"\\n                    className=\\\"header-logo-wrap w-nav-brand w--current\\\"\\n                  >\\n                    <img\\n                      loading=\\\"lazy\\\"\\n                      src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c968_16fbc52c8b926ebab0f096f301c66ee9_logo.svg\\\"\\n                      alt=\\\"logo\\\"\\n                      className=\\\"header-logo\\\"\\n                    />\\n                  </a>\\n                </div>\\n                <nav role=\\\"navigation\\\" className=\\\"nav-menu w-nav-menu\\\">\\n                  <a\\n    \n<truncated 7782 bytes>",
+      "TargetFile": "\"e:/Galib Bhai/src/app/page.tsx\"",
+      "toolAction": "\"Update app/page.tsx\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 1777,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Update aboutTitle and aboutText in homepage\"",
+      "EndLine": "178",
+      "Instruction": "\"Replace hardcoded title and text with dynamic settings\"",
+      "ReplacementContent": "\"                <h2\\n                  data-w-id=\\\"161dffb8-d190-cecb-b5b1-c5ad188b7496\\\"\\n                  className=\\\"about-section-title\\\"\\n                >\\n                  {settings?.aboutTitle || \\\"We are expert in house and office cleaning!\\\"}\\n                </h2>\\n                <p\\n                  data-w-id=\\\"15995c70-64c9-d55e-60d3-2792e8f23ff4\\\"\\n                  className=\\\"abou-left-text\\\"\\n                >\\n                  {settings?.aboutText || \\\"We’re a forward-thinking architecture firm committed to creating designs that are not only visually stunning but also environmentally responsible and functional\\\"}\\n                </p>\"",
+      "StartLine": "165",
+      "TargetContent": "\"                <h2\\n                  data-w-id=\\\"161dffb8-d190-cecb-b5b1-c5ad188b7496\\\"\\n                  className=\\\"about-section-title\\\"\\n                >\\n                  We are expert in house and office cleaning!\\n                </h2>\\n                <p\\n                  data-w-id=\\\"15995c70-64c9-d55e-60d3-2792e8f23ff4\\\"\\n                  className=\\\"abou-left-text\\\"\\n                >\\n                  We’re a forward-thinking architecture firm committed to\\n                  creating designs that are not only visually stunning but also\\n                  environmentally responsible and functional\\n                </p>\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Fix aboutTitle text\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 1783,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Update aboutButton Link and Text in homepage\"",
+      "EndLine": "182",
+      "Instruction": "\"Replace hardcoded button text and link with dynamic settings\"",
+      "ReplacementContent": "\"                <a\\n                  data-w-id=\\\"e1a4c6e0-3100-87fd-a370-6fdc9638b190\\\"\\n                  href={settings?.aboutButtonLink || \\\"/about\\\"}\\n                  className=\\\"abou-left-btn-wrap w-inline-block\\\"\\n                >\\n                  <div className=\\\"abou-left-btn-text\\\">{settings?.aboutButtonText || \\\"More about us\\\"}</div>\"",
+      "StartLine": "177",
+      "TargetContent": "\"                <a\\n                  data-w-id=\\\"e1a4c6e0-3100-87fd-a370-6fdc9638b190\\\"\\n                  href=\\\"/about\\\"\\n                  className=\\\"abou-left-btn-wrap w-inline-block\\\"\\n                >\\n                  <div className=\\\"abou-left-btn-text\\\">More about us</div>\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Fix button link text\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 1789,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Update about stats in homepage\"",
+      "EndLine": "223",
+      "Instruction": "\"Replace hardcoded stats with dynamic settings\"",
+      "ReplacementContent": "\"                  <div className=\\\"counter-item\\\">\\n                    <div className=\\\"counter-item-text\\\">{settings?.aboutStat1Num || \\\"17\\\"}</div>\\n                    <p className=\\\"counter-text\\\">{settings?.aboutStat1Text || \\\"Years of experience\\\"}</p>\\n                  </div>\\n                  <div className=\\\"counter-item\\\">\\n                    <div className=\\\"counter-item-text\\\">{settings?.aboutStat2Num || \\\"67+\\\"}</div>\\n                    <p className=\\\"counter-text\\\">{settings?.aboutStat2Text || \\\"Expert members\\\"}</p>\\n                  </div>\\n                  <div className=\\\"counter-item\\\">\\n                    <div className=\\\"counter-item-text\\\">{settings?.aboutStat3Num || \\\"1M+\\\"}</div>\\n                    <p className=\\\"counter-text _02\\\">{settings?.aboutStat3Text || \\\"Fully satisfied clients\\\"}</p>\\n                  </div>\"",
+      "StartLine": "211",
+      "TargetContent": "\"                  <div className=\\\"counter-item\\\">\\n                    <div className=\\\"counter-item-text\\\">17</div>\\n                    <p className=\\\"counter-text\\\">Years of experience</p>\\n                  </div>\\n                  <div className=\\\"counter-item\\\">\\n                    <div className=\\\"counter-item-text\\\">67+</div>\\n                    <p className=\\\"counter-text\\\">Expert members</p>\\n                  </div>\\n                  <div className=\\\"counter-item\\\">\\n                    <div className=\\\"counter-item-text\\\">1M+</div>\\n                    <p className=\\\"counter-text _02\\\">Fully satisfied clients</p>\\n                  </div>\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Fix about stats\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 1991,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Add back the view all projects button\"",
+      "EndLine": "316",
+      "Instruction": "\"Insert button between portfolio-item-wrap and slider-2\"",
+      "ReplacementContent": "\"              </div>\\n              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '40px', marginBottom: '20px' }}>\\n                <a\\n                  href=\\\"/portfolio\\\"\\n                  className=\\\"abou-left-btn-wrap w-inline-block\\\"\\n                  style={{ textDecoration: 'none' }}\\n                >\\n                  <div className=\\\"abou-left-btn-text\\\">View All Projects</div>\\n                  <img\\n                    src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69944edb75b9e00fcbef6899_arrow-3.svg\\\"\\n                    loading=\\\"lazy\\\"\\n                    alt=\\\"arrow-3\\\"\\n                  />\\n                </a>\\n              </div>\\n              <div\\n\"",
+      "StartLine": "315",
+      "TargetContent": "\"              </div>\\n              <div\\n\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Restore deleted button\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 1994,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Add back the view all projects button\"",
+      "EndLine": "320",
+      "Instruction": "\"Insert button between portfolio-item-wrap and slider-2\"",
+      "ReplacementContent": "\"              </div>\\n              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '40px', marginBottom: '20px' }}>\\n                <a\\n                  href=\\\"/portfolio\\\"\\n                  className=\\\"abou-left-btn-wrap w-inline-block\\\"\\n                  style={{ textDecoration: 'none' }}\\n                >\\n                  <div className=\\\"abou-left-btn-text\\\">View All Projects</div>\\n                  <img\\n                    src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69944edb75b9e00fcbef6899_arrow-3.svg\\\"\\n                    loading=\\\"lazy\\\"\\n                    alt=\\\"arrow-3\\\"\\n                  />\\n                </a>\\n              </div>\\n              <div\\n                data-delay={4000}\\n                data-animation=\\\"slide\\\"\\n                className=\\\"slider-2 w-slider\\\"\\n                data-autoplay=\\\"true\\\"\"",
+      "StartLine": "315",
+      "TargetContent": "\"              </div>\\n              <div\\n                data-delay={4000}\\n                data-animation=\\\"slide\\\"\\n                className=\\\"slider-2 w-slider\\\"\\n                data-autoplay=\\\"true\\\"\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Restore deleted button\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 2013,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Update the view all projects button to match the theme\"",
+      "EndLine": "327",
+      "Instruction": "\"Replace the ugly button with the theme-button-wrap\"",
+      "ReplacementContent": "\"              </div>\\n              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '60px', marginBottom: '20px' }}>\\n                <div className=\\\"theme-button-wrap\\\">\\n                  <a href=\\\"/portfolio\\\" className=\\\"btn-link-wrap color w-inline-block\\\">\\n                    <div className=\\\"btn-text-wrap-02\\\">\\n                      <div className=\\\"btn-text-box\\\">\\n                        <div className=\\\"button-text\\\">View All Projects</div>\\n                        <div className=\\\"button-text\\\">View All Projects</div>\\n                      </div>\\n                      <div className=\\\"btn-text-box _02\\\">\\n                        <img loading=\\\"lazy\\\" src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg\\\" alt=\\\"arrow\\\" className=\\\"arrow\\\" />\\n                        <img loading=\\\"lazy\\\" src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/6993e87e5c9fb7ab98b7c969_bd1755aabd74c7ab98fc97a5e4c63769_arrow.svg\\\" alt=\\\"arrow\\\" className=\\\"arrow\\\" />\\n                      </div>\\n                    </div>\\n                  </a>\\n                </div>\\n              </div>\\n              <div\"",
+      "StartLine": "316",
+      "TargetContent": "\"              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '40px', marginBottom: '20px' }}>\\n                <a\\n                  href=\\\"/portfolio\\\"\\n                  className=\\\"abou-left-btn-wrap w-inline-block\\\"\\n                  style={{ textDecoration: 'none' }}\\n                >\\n                  <div className=\\\"abou-left-btn-text\\\">View All Projects</div>\\n                  <img\\n                    src=\\\"https://cdn.prod.website-files.com/6992f787e294936178f309fb/69944edb75b9e00fcbef6899_arrow-3.svg\\\"\\n                    loading=\\\"lazy\\\"\\n                    alt=\\\"arrow-3\\\"\\n                  />\\n                </a>\\n              </div>\\n              <div\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Update button style\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 2019,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Remove extra closing div\"",
+      "EndLine": "317",
+      "Instruction": "\"Remove the duplicate closing div\"",
+      "ReplacementContent": "\"              </div>\\n              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '60px', marginBottom: '20px' }}>\"",
+      "StartLine": "315",
+      "TargetContent": "\"              </div>\\n              </div>\\n              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '60px', marginBottom: '20px' }}>\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Remove extra div\"",
+      "toolSummary": "\"File edit\""
+    }
+  },
+  {
+    "step_index": 2065,
+    "name": "replace_file_content",
+    "args": {
+      "AllowMultiple": "false",
+      "Description": "\"Remove extra div\"",
+      "EndLine": "386",
+      "Instruction": "\"Remove the duplicate div\"",
+      "ReplacementContent": "\"                </div>\\n                <div className=\\\"left-arrow w-slider-arrow-left\\\">\"",
+      "StartLine": "384",
+      "TargetContent": "\"                </div>\\n                </div>\\n                <div className=\\\"left-arrow w-slider-arrow-left\\\">\"",
+      "TargetFile": "\"e:\\\\Galib Bhai\\\\src\\\\app\\\\page.tsx\"",
+      "toolAction": "\"Fix extra div syntax error\"",
+      "toolSummary": "\"File edit\""
+    }
+  }
+]

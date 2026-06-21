@@ -1,0 +1,59 @@
+Created At: 2026-06-11T17:08:08Z
+Completed At: 2026-06-11T17:08:08Z
+File Path: `file:///e:/Galib%20Bhai/src/app/page.tsx`
+Total Lines: 1773
+Total Bytes: 90848
+Showing lines 500 to 550
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+500:                         role="list"
+501:                         className="portfolio-collection-list w-dyn-items"
+502:                       >
+503:                         <div
+504:                           role="listitem"
+505:                           className="portfolio-collection w-dyn-item"
+506:                         >
+507:                           <div
+508:                             data-w-id="e3062c9c-0a9d-1fad-442c-88fd78309b3b"
+509:                             className="portfolio-collection-wrap"
+510:                           >
+511:                             <div className="portfolio-collection-img-wrap">
+512:                               <img
+513:                                 src="https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/699543c6728987997b662853_Luxury%20Beachfront%20Resort.avif"
+514:                                 loading="lazy"
+515:                                 alt=""
+516:                                 className="portfolio-collection-img"
+517:                               />
+518:                               <div className="location-wrap">
+519:                                 <img
+520:                                   src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/69955392cf579f46357e268e_location.svg"
+521:                                   loading="lazy"
+522:                                   alt="location"
+523:                                 />
+524:                                 <div className="location">Malibu, CA</div>
+525:                               </div>
+526:                             </div>
+527:                             <div className="portfolio-collection-text-wrap">
+528:                               <div className="portfolio-collection-text">
+529:                                 Luxury Beachfront Resort
+530:                               </div>
+531:                               <a
+532:                                 href="/portfolio/luxury-beachfront-resort"
+533:                                 className="abou-left-btn-wrap w-inline-block"
+534:                               >
+535:                                 <div className="abou-left-btn-text">
+536:                                   More about us
+537:                                 </div>
+538:                                 <img
+539:                                   src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/69944edb75b9e00fcbef6899_arrow-3.svg"
+540:                                   loading="lazy"
+541:                                   alt="arrow-3"
+542:                                 />
+543:                               </a>
+544:                             </div>
+545:                           </div>
+546:                         </div>
+547:                       </div>
+548:                     </div>
+549:                   </div>
+550:                 </div>
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

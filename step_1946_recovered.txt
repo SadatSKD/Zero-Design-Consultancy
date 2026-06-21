@@ -1,0 +1,74 @@
+Created At: 2026-06-11T17:06:43Z
+Completed At: 2026-06-11T17:06:43Z
+File Path: `file:///e:/Galib%20Bhai/src/app/page.tsx`
+Total Lines: 1773
+Total Bytes: 90848
+Showing lines 380 to 450
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+380:                           </div>
+381:                         </div>
+382:                       </div>
+383:                     </div>
+384:                   </div>
+385:                   <div className="slide-2 w-slide">
+386:                     <div className="portfolio-collection-list-wrapper _02 max-weight w-dyn-list">
+387:                       <div
+388:                         role="list"
+389:                         className="portfolio-collection-list w-dyn-items"
+390:                       >
+391:                         <div
+392:                           role="listitem"
+393:                           className="portfolio-collection w-dyn-item"
+394:                         >
+395:                           <div
+396:                             data-w-id="6dac7415-02a2-8063-80b6-fddd3a1c0a1b"
+397:                             className="portfolio-collection-wrap"
+398:                           >
+399:                             <div className="portfolio-collection-img-wrap">
+400:                               <img
+401:                                 src="https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954217048443520bd0e1f8_Corporate%20Office%20Tower.avif"
+402:                                 loading="lazy"
+403:                                 alt="Corporate Office Tower"
+404:                                 className="portfolio-collection-img"
+405:                               />
+406:                               <div className="location-wrap">
+407:                                 <img
+408:                                   src="https://cdn.prod.website-files.com/699
+<truncated 401 bytes>
+        </div>
+416:                             </div>
+417:                             <div className="portfolio-collection-text-wrap _02">
+418:                               <div className="portfolio-collection-text">
+419:                                 Corporate Office Tower
+420:                               </div>
+421:                               <a
+422:                                 href="/portfolio/corporate-office-tower"
+423:                                 className="abou-left-btn-wrap w-inline-block"
+424:                               >
+425:                                 <div className="abou-left-btn-text">
+426:                                   See Full Project
+427:                                 </div>
+428:                                 <img
+429:                                   src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/69944edb75b9e00fcbef6899_arrow-3.svg"
+430:                                   loading="lazy"
+431:                                   alt="arrow-3"
+432:                                 />
+433:                               </a>
+434:                             </div>
+435:                           </div>
+436:                         </div>
+437:                       </div>
+438:                     </div>
+439:                   </div>
+440:                   <div className="slide-2 w-slide">
+441:                     <div className="portfolio-collection-list-wrapper w-dyn-list">
+442:                       <div
+443:                         role="list"
+444:                         className="portfolio-collection-list w-dyn-items"
+445:                       >
+446:                         <div
+447:                           role="listitem"
+448:                           className="portfolio-collection w-dyn-item"
+449:                         >
+450:                           <div
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

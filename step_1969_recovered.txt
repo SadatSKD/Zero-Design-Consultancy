@@ -1,0 +1,39 @@
+Created At: 2026-06-11T17:08:02Z
+Completed At: 2026-06-11T17:08:02Z
+File Path: `file:///e:/Galib%20Bhai/src/app/page.tsx`
+Total Lines: 1773
+Total Bytes: 90848
+Showing lines 450 to 480
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+450:                           <div
+451:                             data-w-id="2f6dbc81-69d4-531c-468e-7a9937cfb2db"
+452:                             className="portfolio-collection-wrap"
+453:                           >
+454:                             <div className="portfolio-collection-img-wrap">
+455:                               <img
+456:                                 src="https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954292bcd8700b1be9f572_Sustainable%20Urban%20Park.avif"
+457:                                 loading="lazy"
+458:                                 alt=""
+459:                                 sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px"
+460:                                 srcSet="https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954292bcd8700b1be9f572_Sustainable%20Urban%20Park-p-500.avif 500w, https://cdn.prod.website-files.com/6995413c8b84463cfd35fc18/69954292bcd8700b1be9f572_Sustainable%20Urban%20Park.avif 860w"
+461:                                 className="portfolio-collection-img"
+462:                               />
+463:                               <div className="location-wrap">
+464:                                 <img
+465:                                   src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/69955392cf579f46357e268e_location.svg"
+466:                                   loading="lazy"
+467:                                   alt="location"
+468:                                 />
+469:                                 <div className="location">
+470:                                   Downtown Chicago, IL
+471:                                 </div>
+472:                               </div>
+473:                             </div>
+474:                             <div className="portfolio-collection-text-wrap">
+475:                               <div className="portfolio-collection-text">
+476:                                 Sustainable Urban Park
+477:                               </div>
+478:                               <a
+479:                                 href="/portfolio/sustainable-urban-park"
+480:                                 className="abou-left-btn-wrap w-inline-block"
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

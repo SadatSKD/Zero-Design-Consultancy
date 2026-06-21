@@ -1,0 +1,59 @@
+Created At: 2026-06-11T17:08:15Z
+Completed At: 2026-06-11T17:08:15Z
+File Path: `file:///e:/Galib%20Bhai/src/app/page.tsx`
+Total Lines: 1773
+Total Bytes: 90848
+Showing lines 550 to 600
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+550:                 </div>
+551:                 <div className="left-arrow w-slider-arrow-left">
+552:                   <img
+553:                     src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/6992fa22f7a8c20d7afd8f53_91308dd43895af1d1bf6619ca98ee561_arrow-02.svg"
+554:                     loading="lazy"
+555:                     alt="arrow-02"
+556:                   />
+557:                 </div>
+558:                 <div className="right-arrow w-slider-arrow-right">
+559:                   <img
+560:                     src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/699687507bb45128560b96fc_testi-arrow-02.svg"
+561:                     loading="lazy"
+562:                     alt="testi-arrow-02"
+563:                   />
+564:                 </div>
+565:                 <div className="slide-nav-2 w-slider-nav w-round w-num" />
+566:               </div>
+567:             </div>
+568:           </div>
+569:         </section>
+570:         <section className="service">
+571:           <div className="w-layout-blockcontainer container w-container">
+572:             <div className="service-row">
+573:               <div className="service-top">
+574:                 <div className="service-top-left">
+575:                   <div
+576:                     data-w-id="f92041ed-40a2-c4b5-1fe2-13a4666afeb0"
+577:                     className="section-title-wrap"
+578:                   >
+579:                     <div className="section-title-cirle" />
+580:                     <div className="section-title">Services</div>
+581:                   </div>
+582:                   <h2
+583:                     data-w-id="b7bf8bf9-14ad-7e99-0b4d-c5956d773725"
+584:                     className="service-section-title"
+585:                   >
+586:                     Architectural Services Tailored to Your Need.
+587:                   </h2>
+588:                 </div>
+589:                 <img
+590:                   src="https://cdn.prod.website-files.com/6992f787e294936178f309fb/69955c8fb036a9c2d0bcd309_Architectural%20Services%20Tailored%20to%20Your%20Need.avif"
+591:                   loading="lazy"
+592:                   data-w-id="c478ad85-9810-bf28-9ea9-7eb128b8ef23"
+593:                   alt="Modern white curvilinear building with large glass windows and a smooth wave-like roof design under a clear sky."
+594:                   className="service-top-img"
+595:                 />
+596:                 <div
+597:                   data-w-id="c5abb566-5a9b-6bf9-2b18-ab2b8955c2fe"
+598:                   className="service-top-right"
+599:                 >
+600:                   <img
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
